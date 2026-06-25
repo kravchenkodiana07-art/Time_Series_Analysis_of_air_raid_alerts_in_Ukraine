@@ -34,6 +34,7 @@ The solution utilizes pure Python with the following libraries:
    ```bash
    python3 tactical_pipeline.py
    ```
+5. Open the generated `defense_dashboard.html` file in your preferred web browser to view the interactive visualizations. You can do this by double-clicking the file in your file explorer or by opening it directly from your browser.
 
 ## Output
 
